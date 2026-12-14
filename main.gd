@@ -55,7 +55,7 @@ func _unhandled_input(event):
 		return
 	if not bat.is_empty():
 		return
-	var pos = get_global_mouse_position()
+	var pos = make_input_local(event).position
 	if event.pressed:
 		dragging = true
 		drag_from = pos
